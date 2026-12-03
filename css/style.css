@@ -269,6 +269,15 @@ section {
 }
 
 .facilitator-card img {
+    width: 300px;
+    height: 300px;
+    border-radius: 20%;
+    margin-bottom: 1rem;
+    border: 3px solid var(--accent-border);
+    object-fit: cover;
+}
+
+.facilitator-card vid {
     width: 250px;
     height: 250px;
     border-radius: 20%;
