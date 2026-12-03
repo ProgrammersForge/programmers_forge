@@ -439,7 +439,7 @@ section {
     border: 1px solid var(--border);
 }
 
-.event-card vid {
+.event-card video {
     width: 100%;
     max-width: 320px;
     height: auto;
